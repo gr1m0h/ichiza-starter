@@ -23,6 +23,10 @@ jobs:
   new:
     runs-on: ubuntu-latest
     steps:
+      - uses: cicd-sensor/cicd-sensor-action@2bc31a18949a77cd5f5bd452f24f00fbb507cdf6 # v0.0.41
+        with:
+          enable-html-report: 'false'
+          enable-attestation-artifact: 'false'
       - uses: actions/checkout@v7
       - uses: gr1m0h/ichiza/actions/new@v0.5.4
         with:
