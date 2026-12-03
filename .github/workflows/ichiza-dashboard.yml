@@ -22,7 +22,7 @@ jobs:
         with:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
-      - uses: gr1m0h/ichiza/actions/dashboard@v0.5.4
+      - uses: gr1m0h/ichiza/actions/dashboard@4130a66913192cd601cb6e3d74617be926df6eef # v0.5.4
         with:
           version: v0.5.4
           issue-number: ${{ github.event.issue.number }}
@@ -37,8 +37,8 @@ jobs:
         with:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
-      - uses: actions/checkout@v7
-      - uses: gr1m0h/ichiza/actions/setup@v0.5.4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: gr1m0h/ichiza/actions/setup@4130a66913192cd601cb6e3d74617be926df6eef # v0.5.4
         with:
           version: v0.5.4
       - name: Sync event definitions to Dashboard Issues
@@ -50,6 +50,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - name: Refresh shared metrics after definition synchronization
-        uses: gr1m0h/ichiza/actions/metrics@v0.5.4
+        uses: gr1m0h/ichiza/actions/metrics@4130a66913192cd601cb6e3d74617be926df6eef # v0.5.4
         env:
           GH_TOKEN: ${{ github.token }}
