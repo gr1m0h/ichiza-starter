@@ -28,6 +28,8 @@ jobs:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: gr1m0h/ichiza/actions/new@v0.5.5
         with:
           version: v0.5.4
@@ -38,3 +40,7 @@ jobs:
           create-dashboard: "true"
         env:
           GH_TOKEN: ${{ github.token }}
+          # Configure Git authentication only for this action's git push.
+          GIT_CONFIG_COUNT: '1'
+          GIT_CONFIG_KEY_0: credential.https://github.com.helper
+          GIT_CONFIG_VALUE_0: '!gh auth git-credential'
