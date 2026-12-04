@@ -18,6 +18,8 @@ jobs:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - name: Check SLACK_WEBHOOK_URL
         id: slack
         env:

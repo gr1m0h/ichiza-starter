@@ -17,6 +17,8 @@ jobs:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       # The connpass API key is opt-in (issued on request by connpass support),
       # so a missing secret skips the run instead of failing every morning.
       - name: Check CONNPASS_API_KEY
