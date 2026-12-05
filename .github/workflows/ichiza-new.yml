@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: gr1m0h/ichiza/actions/new@v0.5.5
+      - uses: gr1m0h/ichiza/actions/new@v0.5.6
         with:
           version: v0.5.4
           slug: ${{ inputs.slug }}
